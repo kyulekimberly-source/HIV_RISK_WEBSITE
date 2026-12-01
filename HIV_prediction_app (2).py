@@ -2,6 +2,7 @@
 import streamlit as st
 import joblib
 import pandas as pd
+import streamlit.components.v1 as components
 
 
 # ============================================================
