@@ -1,0 +1,16 @@
+{
+  "name": "HIV Risk Prediction",
+  "short_name": "HIV Predictor",
+  "description": "HIV risk assessment and prediction application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00695c",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2966/2966327.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
