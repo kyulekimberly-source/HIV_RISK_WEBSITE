@@ -8,7 +8,7 @@ import pandas as pd
 # LOAD FINAL RANDOM FOREST MODEL
 # ============================================================
 
-model_path = "/content/sample_data/HIV DATASET (3) (1).xlsx"
+model_path = "random_forest_HIV_15_questions_FINAL.joblib"
 
 model = joblib.load(model_path)
 
